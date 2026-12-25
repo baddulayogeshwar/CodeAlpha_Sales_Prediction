@@ -1,36 +1,94 @@
-# CodeAlpha Sales Prediction using Python
+# Sales Prediction Using Machine Learning
 
-## Project Overview
-This project was completed as part of my CodeAlpha Data Science Internship.
+## 📌 Project Overview
 
-The objective is to predict sales based on advertising expenditure across TV, Radio, and Newspaper platforms using Python and machine learning.
+This project focuses on predicting sales using machine learning techniques. It explores historical sales data, identifies patterns, and builds predictive models to estimate future sales.
 
-## Technologies Used
+## 🎯 Objectives
+
+- Analyze historical sales data.
+- Perform data cleaning and preprocessing.
+- Identify relationships between input features and sales.
+- Train machine learning models.
+- Evaluate and compare model performance.
+
+## 🛠️ Technologies Used
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- Jupyter Notebook
 
-## Machine Learning Models
+## 🤖 Machine Learning Models
+
 - Linear Regression
 - Random Forest Regression
 
-## Project Workflow
-1. Data collection and loading
-2. Data cleaning and preprocessing
-3. Exploratory Data Analysis
-4. Data visualization
-5. Model training and evaluation
-6. Sales prediction
-7. Marketing insights
+## 📂 Project Structure
 
-## Results
-The models are evaluated using MAE, MSE, RMSE, and R² score.
+```text
+CodeAlpha_Sales_Prediction/
+│
+├── Dataset/
+├── notebooks/
+├── sales_prediction.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-## Internship
-CodeAlpha – Data Science Internship
+*Update this structure to match your actual repository.*
 
-## Author
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/baddulayogeshwar/CodeAlpha_Sales_Prediction.git
+```
+
+Navigate into the project:
+
+```bash
+cd CodeAlpha_Sales_Prediction
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## ▶️ Run the Project
+
+Run your actual Python script:
+
+```bash
+python sales_prediction.py
+```
+
+Alternatively, open and execute the Jupyter Notebook.
+
+## 📊 Model Evaluation
+
+Evaluate your models using:
+
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- Root Mean Squared Error (RMSE)
+- R² Score
+
+Add your actual model results here after evaluation.
+
+## 📈 Results and Insights
+
+The project compares Linear Regression and Random Forest Regression to understand their predictive performance on the selected dataset.
+
+## 👨‍💻 Author
+
 Baddula Yogeshwar
+
+[GitHub Profile](https://github.com/baddulayogeshwar)
